@@ -1,0 +1,2 @@
+Operacao: Soma
+Resultado:  15.0
